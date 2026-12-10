@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,7 +9,9 @@
   <!-- Google Fonts: Cormorant Garamond (Editorial Serif), Plus Jakarta Sans (Clean Sans), JetBrains Mono (Metadata) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -37,13 +40,15 @@
 
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body class="bg-obsidian text-ivory relative selection:bg-terracotta/30">
 
   <!-- Subtle Film Grain Overlay -->
   <div class="film-grain" aria-hidden="true"></div>
 
   <!-- Toast Notification Banner (Non-blocking replacement for alert) -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-surface border border-ivory/15 text-ivory px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 max-w-sm">
+  <div id="toast"
+    class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-surface border border-ivory/15 text-ivory px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 max-w-sm">
     <span class="w-2 h-2 rounded-full bg-amber shrink-0"></span>
     <p id="toastMessage" class="text-xs font-mono tracking-wide text-ivory/90"></p>
   </div>
@@ -55,7 +60,8 @@
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between gap-4">
       <!-- Brand Mark -->
       <a href="#" class="flex items-center gap-3 group focus:outline-none">
-        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-ivory/20 bg-surface font-serif text-base font-medium tracking-wider text-amber group-hover:border-terracotta transition-colors">
+        <span
+          class="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-ivory/20 bg-surface font-serif text-base font-medium tracking-wider text-amber group-hover:border-terracotta transition-colors">
           DS.
         </span>
         <span class="font-mono text-xs sm:text-sm tracking-[0.2em] uppercase text-ivory font-medium">
@@ -72,12 +78,8 @@
         </nav>
 
         <!-- Mobile Menu Button -->
-        <button
-          type="button"
-          onclick="toggleMobileMenu()"
-          aria-label="Toggle navigation menu"
-          class="md:hidden p-2 rounded-lg border border-ivory/15 text-ivory hover:bg-surface"
-        >
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu"
+          class="md:hidden p-2 rounded-lg border border-ivory/15 text-ivory hover:bg-surface">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 7.5h16.5M3.75 16.5h16.5" />
           </svg>
@@ -88,8 +90,10 @@
     <!-- Mobile Dropdown Nav -->
     <div id="mobileMenu" class="hidden md:hidden border-t border-ivory/[0.12] bg-charcoal px-5 py-4 space-y-3">
       <a href="#work" onclick="toggleMobileMenu()" class="block text-sm text-ivory/90 hover:text-amber py-1.5">Work</a>
-      <a href="#about" onclick="toggleMobileMenu()" class="block text-sm text-ivory/90 hover:text-amber py-1.5">About</a>
-      <a href="#contact" onclick="toggleMobileMenu()" class="block text-sm text-ivory/90 hover:text-amber py-1.5">Contact</a>
+      <a href="#about" onclick="toggleMobileMenu()"
+        class="block text-sm text-ivory/90 hover:text-amber py-1.5">About</a>
+      <a href="#contact" onclick="toggleMobileMenu()"
+        class="block text-sm text-ivory/90 hover:text-amber py-1.5">Contact</a>
     </div>
   </header>
 
@@ -100,7 +104,8 @@
     <section class="relative border-b border-ivory/[0.12] pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <!-- Top Metadata Strip -->
-        <div class="flex flex-wrap items-center justify-between gap-3 pb-8 sm:pb-12 border-b border-ivory/[0.12] text-[11px] sm:text-xs font-mono uppercase tracking-[0.18em] text-stone">
+        <div
+          class="flex flex-wrap items-center justify-between gap-3 pb-8 sm:pb-12 border-b border-ivory/[0.12] text-[11px] sm:text-xs font-mono uppercase tracking-[0.18em] text-stone">
           <span class="text-amber">Photographer / Filmmaker / Editor</span>
           <span>Based in Karnataka, India · Visual stories</span>
         </div>
@@ -111,26 +116,28 @@
           <div class="lg:col-span-6 space-y-7 reveal-up visible">
             <div class="inline-flex items-center gap-2.5 px-3 py-1 rounded-full border border-ivory/15 bg-surface/60">
               <span class="font-serif italic text-amber text-sm">DS.</span>
-              <span class="text-[11px] font-mono uppercase tracking-widest text-stone">Independent creative / India</span>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-stone">Independent creative /
+                India</span>
             </div>
 
-            <h1 class="font-serif text-5xl sm:text-6xl xl:text-[5.25rem] font-normal leading-[0.98] tracking-[-0.02em] text-ivory">
+            <h1
+              class="font-serif text-5xl sm:text-6xl xl:text-[5.25rem] font-normal leading-[0.98] tracking-[-0.02em] text-ivory">
               Ordinary life.<br />
               <span class="italic text-amber/95">Extraordinary</span><br />
               frames.
             </h1>
 
             <p class="text-base sm:text-lg text-stone leading-relaxed max-w-xl font-light">
-              I’m Darshan Sigandhoor, a visual storyteller from Malenadu, Karnataka. I capture the people, places and fleeting moments that make everyday life worth remembering.
+              I’m Darshan Sigandhoor, a visual storyteller from Malenadu, Karnataka. I capture the people, places and
+              fleeting moments that make everyday life worth remembering.
             </p>
 
             <div class="pt-2 flex flex-wrap items-center gap-6">
-              <a
-                href="#work"
-                class="group inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-ivory text-obsidian font-medium text-sm tracking-wide hover:bg-amber hover:text-obsidian transition-all duration-300"
-              >
+              <a href="#work"
+                class="group inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-ivory text-obsidian font-medium text-sm tracking-wide hover:bg-amber hover:text-obsidian transition-all duration-300">
                 <span>Explore selected work</span>
-                <span class="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5">↘</span>
+                <span
+                  class="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5">↘</span>
               </a>
 
               <span class="text-xs font-mono uppercase tracking-wider text-stone">
@@ -143,21 +150,18 @@
           <div class="lg:col-span-6 reveal-up visible">
             <div class="group relative rounded-2xl overflow-hidden border border-ivory/[0.15] bg-charcoal shadow-2xl">
               <!-- Aspect Ratio Container -->
-              <div
-                id="slot-hero"
-                class="frame-zoom relative aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] w-full overflow-hidden bg-surface"
-              >
+              <div id="slot-hero"
+                class="frame-zoom relative aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] w-full overflow-hidden bg-surface">
                 <!-- Uploaded Image Layer (Hidden until image is loaded) -->
-                <img
-                  id="img-hero"
-                  alt="Portfolio hero photograph — Darshan Sigandhoor"
-                  class="hidden w-full h-full object-cover"
-                />
+                <img id="img-hero" alt="Portfolio hero photograph — Darshan Sigandhoor"
+                  class="hidden w-full h-full object-cover" />
 
                 <!-- Atmospheric Editorial Placeholder SVG until DSC02914.JPG is chosen -->
-                <div id="fallback-hero" class="art-fallback w-full h-full relative flex flex-col justify-between p-6 sm:p-8 bg-gradient-to-br from-[#1B1815] via-[#12110F] to-[#0B0A09]">
+                <div id="fallback-hero"
+                  class="art-fallback w-full h-full relative flex flex-col justify-between p-6 sm:p-8 bg-gradient-to-br from-[#1B1815] via-[#12110F] to-[#0B0A09]">
                   <!-- Decorative Viewfinder Grid & Malenadu Mist Light -->
-                  <svg class="absolute inset-0 w-full h-full opacity-55" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+                  <svg class="absolute inset-0 w-full h-full opacity-55" viewBox="0 0 800 1000"
+                    preserveAspectRatio="xMidYMid slice">
                     <defs>
                       <radialGradient id="malenaduGlow" cx="65%" cy="32%" r="55%">
                         <stop offset="0%" stop-color="#D89B56" stop-opacity="0.34" />
@@ -174,7 +178,8 @@
                     <line x1="533" y1="0" x2="533" y2="1000" stroke="#F3EFEA" stroke-opacity="0.06" stroke-width="1" />
                     <line x1="0" y1="333" x2="800" y2="333" stroke="#F3EFEA" stroke-opacity="0.06" stroke-width="1" />
                     <line x1="0" y1="666" x2="800" y2="666" stroke="#F3EFEA" stroke-opacity="0.06" stroke-width="1" />
-                    <circle cx="400" cy="500" r="95" fill="none" stroke="#D89B56" stroke-opacity="0.22" stroke-dasharray="4 6" />
+                    <circle cx="400" cy="500" r="95" fill="none" stroke="#D89B56" stroke-opacity="0.22"
+                      stroke-dasharray="4 6" />
                   </svg>
 
                   <!-- Top Viewfinder HUD -->
@@ -190,7 +195,8 @@
                   </div>
 
                   <!-- Bottom Caption Strip -->
-                  <div class="relative z-10 flex items-center justify-between text-[11px] font-mono text-stone border-t border-ivory/10 pt-3">
+                  <div
+                    class="relative z-10 flex items-center justify-between text-[11px] font-mono text-stone border-t border-ivory/10 pt-3">
                     <span>MALENADU, KARNATAKA</span>
                     <span>13.9299° N, 75.5681° E</span>
                   </div>
@@ -198,7 +204,8 @@
               </div>
 
               <!-- Footer Metadata Caption Bar -->
-              <div class="px-5 py-3.5 bg-charcoal border-t border-ivory/[0.12] flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-stone">
+              <div
+                class="px-5 py-3.5 bg-charcoal border-t border-ivory/[0.12] flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-stone">
                 <span class="text-ivory/90">Hero photograph · <span class="text-amber">DSC02914.JPG</span></span>
                 <span class="text-[11px] uppercase tracking-wider">Portfolio Cover</span>
               </div>
@@ -214,7 +221,8 @@
     <section id="work" class="py-20 sm:py-28 border-b border-ivory/[0.12]">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <!-- Section Header -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-ivory/[0.12] reveal-up">
+        <div
+          class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-ivory/[0.12] reveal-up">
           <div class="space-y-3 max-w-2xl">
             <p class="font-mono text-xs uppercase tracking-[0.22em] text-terracotta">
               01 / Portfolio
@@ -229,22 +237,28 @@
 
           <!-- Interactive Category Filter Bar -->
           <div id="filterBar" class="flex flex-wrap items-center gap-2">
-            <button type="button" data-filter="ALL" class="filter-btn active px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-amber bg-amber text-obsidian transition-all cursor-pointer">
+            <button type="button" data-filter="ALL"
+              class="filter-btn active px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-amber bg-amber text-obsidian transition-all cursor-pointer">
               All (05)
             </button>
-            <button type="button" data-filter="CULTURE / FILM" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
+            <button type="button" data-filter="CULTURE / FILM"
+              class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
               Culture / Film
             </button>
-            <button type="button" data-filter="TRAVEL" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
+            <button type="button" data-filter="TRAVEL"
+              class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
               Travel
             </button>
-            <button type="button" data-filter="FILM" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
+            <button type="button" data-filter="FILM"
+              class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
               Film
             </button>
-            <button type="button" data-filter="DOCUMENTARY" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
+            <button type="button" data-filter="DOCUMENTARY"
+              class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
               Documentary
             </button>
-            <button type="button" data-filter="STREET" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
+            <button type="button" data-filter="STREET"
+              class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider border border-ivory/15 bg-surface/60 text-stone hover:text-ivory hover:border-ivory/35 transition-all cursor-pointer">
               Street
             </button>
           </div>
@@ -256,18 +270,16 @@
         </div>
 
         <!-- Bottom Instagram CTA Link -->
-        <div class="mt-16 pt-10 border-t border-ivory/[0.12] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 reveal-up">
+        <div
+          class="mt-16 pt-10 border-t border-ivory/[0.12] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 reveal-up">
           <p class="text-sm text-stone font-light">
             Continuous visual journal, colour grades &amp; behind-the-scenes reels.
           </p>
-          <a
-            href="https://instagram.com/mr____clicks"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm uppercase tracking-widest text-ivory hover:text-amber transition-colors"
-          >
+          <a href="https://instagram.com/mr____clicks" target="_blank" rel="noopener noreferrer"
+            class="group inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm uppercase tracking-widest text-ivory hover:text-amber transition-colors">
             <span>More work on Instagram</span>
-            <span class="inline-block transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
+            <span
+              class="inline-block transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
           </a>
         </div>
       </div>
@@ -296,10 +308,12 @@
           <div class="lg:col-span-7 space-y-8 reveal-up">
             <div class="space-y-5 text-base sm:text-lg text-ivory/90 font-light leading-relaxed">
               <p>
-                I’m a Karnataka-based photographer, filmmaker and video editor drawn to the beauty of ordinary life. My work explores local culture, traditions, human stories and travel through a cinematic lens.
+                I’m a Karnataka-based photographer, filmmaker and video editor drawn to the beauty of ordinary life. My
+                work explores local culture, traditions, human stories and travel through a cinematic lens.
               </p>
               <p class="text-stone">
-                From the first frame to the final cut, I focus on composition, natural atmosphere and meaningful visual storytelling. I work with Adobe Premiere Pro, DaVinci Resolve and Lightroom.
+                From the first frame to the final cut, I focus on composition, natural atmosphere and meaningful visual
+                storytelling. I work with Adobe Premiere Pro, DaVinci Resolve and Lightroom.
               </p>
             </div>
 
@@ -309,15 +323,18 @@
                 Post-Production &amp; Colour Workflow
               </p>
               <div class="flex flex-wrap gap-2.5">
-                <span class="px-3.5 py-2 rounded-lg border border-ivory/15 bg-surface text-xs font-mono text-ivory/90 flex items-center gap-2">
+                <span
+                  class="px-3.5 py-2 rounded-lg border border-ivory/15 bg-surface text-xs font-mono text-ivory/90 flex items-center gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
                   Adobe Premiere Pro
                 </span>
-                <span class="px-3.5 py-2 rounded-lg border border-ivory/15 bg-surface text-xs font-mono text-ivory/90 flex items-center gap-2">
+                <span
+                  class="px-3.5 py-2 rounded-lg border border-ivory/15 bg-surface text-xs font-mono text-ivory/90 flex items-center gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-amber"></span>
                   DaVinci Resolve
                 </span>
-                <span class="px-3.5 py-2 rounded-lg border border-ivory/15 bg-surface text-xs font-mono text-ivory/90 flex items-center gap-2">
+                <span
+                  class="px-3.5 py-2 rounded-lg border border-ivory/15 bg-surface text-xs font-mono text-ivory/90 flex items-center gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-ivory/70"></span>
                   Adobe Lightroom
                 </span>
@@ -325,21 +342,26 @@
             </div>
 
             <!-- Recognition Highlight Card -->
-            <div class="relative rounded-2xl border border-amber/35 bg-gradient-to-br from-surface via-charcoal to-obsidian p-6 sm:p-8 shadow-xl overflow-hidden">
-              <div class="absolute top-0 right-0 w-40 h-40 bg-terracotta/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div
+              class="relative rounded-2xl border border-amber/35 bg-gradient-to-br from-surface via-charcoal to-obsidian p-6 sm:p-8 shadow-xl overflow-hidden">
+              <div class="absolute top-0 right-0 w-40 h-40 bg-terracotta/10 rounded-full blur-3xl pointer-events-none">
+              </div>
               <div class="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div class="space-y-2">
                   <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-amber">
                     <svg class="w-4 h-4 text-amber" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                     </svg>
                     <span>Recognition</span>
                   </div>
                   <p class="font-serif text-2xl sm:text-[1.7rem] text-ivory leading-snug">
-                    Selected among 10 creators across India for <span class="italic text-amber">GL Creator 2026</span>, powered by Godox.
+                    Selected among 10 creators across India for <span class="italic text-amber">GL Creator 2026</span>,
+                    powered by Godox.
                   </p>
                 </div>
-                <span class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full border border-amber/30 bg-amber/10 font-mono text-[11px] uppercase tracking-widest text-amber">
+                <span
+                  class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full border border-amber/30 bg-amber/10 font-mono text-[11px] uppercase tracking-widest text-amber">
                   Top 10 · India
                 </span>
               </div>
@@ -363,12 +385,14 @@
           </h2>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-ivory/[0.12] border-b border-ivory/[0.12] reveal-up">
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-ivory/[0.12] border-b border-ivory/[0.12] reveal-up">
           <!-- Service 01 -->
           <div class="py-8 md:py-12 md:pr-8 lg:pr-10 space-y-4 group">
             <div class="flex items-center justify-between">
               <span class="font-mono text-xs text-amber tracking-widest">01</span>
-              <span class="w-8 h-[1px] bg-ivory/20 group-hover:w-12 group-hover:bg-terracotta transition-all duration-300"></span>
+              <span
+                class="w-8 h-[1px] bg-ivory/20 group-hover:w-12 group-hover:bg-terracotta transition-all duration-300"></span>
             </div>
             <h3 class="font-serif text-3xl text-ivory group-hover:text-amber transition-colors">
               Photography
@@ -382,7 +406,8 @@
           <div class="py-8 md:py-12 md:px-8 lg:px-10 space-y-4 group">
             <div class="flex items-center justify-between">
               <span class="font-mono text-xs text-amber tracking-widest">02</span>
-              <span class="w-8 h-[1px] bg-ivory/20 group-hover:w-12 group-hover:bg-terracotta transition-all duration-300"></span>
+              <span
+                class="w-8 h-[1px] bg-ivory/20 group-hover:w-12 group-hover:bg-terracotta transition-all duration-300"></span>
             </div>
             <h3 class="font-serif text-3xl text-ivory group-hover:text-amber transition-colors">
               Filmmaking
@@ -396,7 +421,8 @@
           <div class="py-8 md:py-12 md:pl-8 lg:pl-10 space-y-4 group">
             <div class="flex items-center justify-between">
               <span class="font-mono text-xs text-amber tracking-widest">03</span>
-              <span class="w-8 h-[1px] bg-ivory/20 group-hover:w-12 group-hover:bg-terracotta transition-all duration-300"></span>
+              <span
+                class="w-8 h-[1px] bg-ivory/20 group-hover:w-12 group-hover:bg-terracotta transition-all duration-300"></span>
             </div>
             <h3 class="font-serif text-3xl text-ivory group-hover:text-amber transition-colors">
               Video editing
@@ -425,27 +451,23 @@
           </h2>
 
           <p class="text-base sm:text-lg text-stone font-light leading-relaxed max-w-xl">
-            For creative collaborations, photography assignments, filmmaking and editing enquiries, reach out on Instagram.
+            For creative collaborations, photography assignments, filmmaking and editing enquiries, reach out on
+            Instagram.
           </p>
 
           <div class="pt-4 flex flex-wrap items-center gap-4">
-            <a
-              href="https://instagram.com/mr____clicks"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group inline-flex items-center gap-3 px-7 py-4 rounded-full bg-terracotta hover:bg-amber text-ivory hover:text-obsidian font-mono text-sm tracking-wider transition-all duration-300 shadow-lg"
-            >
+            <a href="https://instagram.com/mr____clicks" target="_blank" rel="noopener noreferrer"
+              class="group inline-flex items-center gap-3 px-7 py-4 rounded-full bg-terracotta hover:bg-amber text-ivory hover:text-obsidian font-mono text-sm tracking-wider transition-all duration-300 shadow-lg">
               <span>@mr____clicks</span>
-              <span class="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+              <span
+                class="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
             </a>
 
-            <button
-              type="button"
-              onclick="copyInstagramHandle()"
-              class="inline-flex items-center gap-2 px-5 py-4 rounded-full border border-ivory/20 hover:border-ivory/50 bg-surface/70 text-xs font-mono uppercase tracking-wider text-ivory/90 transition-all cursor-pointer"
-            >
+            <button type="button" onclick="copyInstagramHandle()"
+              class="inline-flex items-center gap-2 px-5 py-4 rounded-full border border-ivory/20 hover:border-ivory/50 bg-surface/70 text-xs font-mono uppercase tracking-wider text-ivory/90 transition-all cursor-pointer">
               <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
               </svg>
               <span>Copy handle</span>
             </button>
@@ -453,7 +475,8 @@
         </div>
 
         <!-- Bottom Footer Bar -->
-        <footer class="mt-20 pt-8 border-t border-ivory/[0.12] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-stone">
+        <footer
+          class="mt-20 pt-8 border-t border-ivory/[0.12] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-stone">
           <span>© 2026 Darshan Sigandhoor</span>
           <div class="flex items-center gap-6">
             <span class="hidden sm:inline text-ivory/50">DARSHAN. SIGANDHOOR · MALENADU</span>
@@ -467,38 +490,32 @@
   <!-- =========================================================
        FULL-SCREEN EDITORIAL LIGHTBOX MODAL
        ========================================================= -->
-  <div
-    id="lightboxModal"
-    role="dialog"
-    aria-modal="true"
+  <div id="lightboxModal" role="dialog" aria-modal="true"
     class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/95 backdrop-blur-xl p-4 sm:p-8"
-    onclick="closeLightbox(event)"
-  >
+    onclick="closeLightbox(event)">
     <div
       class="relative w-full max-w-5xl rounded-2xl border border-ivory/15 bg-charcoal overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12"
-      onclick="event.stopPropagation()"
-    >
+      onclick="event.stopPropagation()">
       <!-- Close Button -->
-      <button
-        type="button"
-        onclick="closeLightbox()"
-        aria-label="Close lightbox"
-        class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-obsidian/80 hover:bg-terracotta text-ivory border border-ivory/20 flex items-center justify-center transition-colors cursor-pointer"
-      >
+      <button type="button" onclick="closeLightbox()" aria-label="Close lightbox"
+        class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-obsidian/80 hover:bg-terracotta text-ivory border border-ivory/20 flex items-center justify-center transition-colors cursor-pointer">
         ✕
       </button>
 
       <!-- Left Image Preview Area -->
-      <div id="lightboxVisual" class="lg:col-span-7 bg-obsidian flex items-center justify-center min-h-[300px] sm:min-h-[440px] max-h-[75vh] overflow-hidden relative">
+      <div id="lightboxVisual"
+        class="lg:col-span-7 bg-obsidian flex items-center justify-center min-h-[300px] sm:min-h-[440px] max-h-[75vh] overflow-hidden relative">
         <!-- Populated dynamically -->
       </div>
 
       <!-- Right Editorial Details Panel -->
-      <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-ivory/[0.12] space-y-6">
+      <div
+        class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-ivory/[0.12] space-y-6">
         <div class="space-y-4">
           <div class="flex items-center gap-3">
             <span id="lbNumber" class="font-mono text-xs text-amber">01.</span>
-            <span id="lbTag" class="px-2.5 py-0.5 rounded-full border border-ivory/15 bg-surface font-mono text-[10px] uppercase tracking-widest text-terracotta">
+            <span id="lbTag"
+              class="px-2.5 py-0.5 rounded-full border border-ivory/15 bg-surface font-mono text-[10px] uppercase tracking-widest text-terracotta">
               CULTURE / FILM
             </span>
           </div>
@@ -519,18 +536,12 @@
 
         <div class="pt-4 border-t border-ivory/10 flex flex-wrap items-center justify-end gap-3">
           <div class="flex items-center gap-2 ml-auto">
-            <button
-              type="button"
-              onclick="navigateLightbox(-1)"
-              class="px-3 py-2 rounded-lg border border-ivory/15 hover:border-ivory/40 text-xs font-mono text-ivory cursor-pointer"
-            >
+            <button type="button" onclick="navigateLightbox(-1)"
+              class="px-3 py-2 rounded-lg border border-ivory/15 hover:border-ivory/40 text-xs font-mono text-ivory cursor-pointer">
               ← Prev
             </button>
-            <button
-              type="button"
-              onclick="navigateLightbox(1)"
-              class="px-3 py-2 rounded-lg border border-ivory/15 hover:border-ivory/40 text-xs font-mono text-ivory cursor-pointer"
-            >
+            <button type="button" onclick="navigateLightbox(1)"
+              class="px-3 py-2 rounded-lg border border-ivory/15 hover:border-ivory/40 text-xs font-mono text-ivory cursor-pointer">
               Next →
             </button>
           </div>
@@ -540,7 +551,7 @@
   </div>
 
   <!-- =========================================================
-       INTERACTIVE PORTFOLIO ENGINE (State, Uploads, Filters, Lightbox)
+       MY PHOTOS
        ========================================================= -->
   <script>
     // Portfolio dataset matching Darshan Sigandhoor's exact projects & filenames
@@ -596,7 +607,7 @@
         description: 'An intimate glimpse into the sacred traditions of Theyyam.',
         slotPrompt: 'Add a Malenadu still',
         projectNote: 'Malenadu arecanut harvest project',
-        fileName: '_DSC5790 (1).jpg',
+        fileName: 'DSC02914.JPG',
         colSpan: 'md:col-span-4',
         aspect: 'aspect-[4/5]',
         palette: ['#26100E', '#9E3323', '#D89B56'],
@@ -915,4 +926,5 @@
     });
   </script>
 </body>
+
 </html>
