@@ -57,11 +57,6 @@ body {
   transform: translateY(0);
 }
 
-/* Clean Preview Mode hides studio upload controls */
-body.preview-locked .studio-control {
-  display: none !important;
-}
-
 /* Image container hover zoom */
 .frame-zoom img,
 .frame-zoom .art-fallback {
